@@ -1,0 +1,9 @@
+build/
+cmake-build-*/
+*.o
+*.a
+*.d
+*.cubin
+*.fatbin
+compile_commands.json
+.DS_Store
